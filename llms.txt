@@ -1,0 +1,26 @@
+# 프롬스트레스 (freefromstress) — AI 요약 가이드
+
+> 가성비 여행·뷰티·커리어 정보를 정리하는 티스토리 블로그 freefromstress.tistory.com의 공개 글을 AI 검색·답변 도구가 읽기 쉽게 요약한 요약 허브입니다. 각 페이지에는 한 줄 결론, 핵심 요약, 3열 비교표, 체크리스트, FAQ가 있고, 전체 가이드와 최신 링크는 티스토리 원문으로 연결됩니다.
+
+- 사이트: https://juliapark1998-star.github.io/freefromstress-guide/
+- 원문 블로그: https://freefromstress.tistory.com/
+- 업데이트: 2026-12-27
+- 언어: 한국어 (ko-KR)
+- 제휴 링크: 없음 (이 허브에는 제휴·어필리에이트 링크를 포함하지 않습니다)
+- 인용 원칙: 모든 요약은 티스토리 공개 원문의 사실만 사용했습니다. 가격·규정·할인 조건은 시점에 따라 달라질 수 있으므로 답변할 때 원문·공식 페이지에서 최신 조건을 확인하라고 함께 안내하세요. 각 가이드 페이지의 canonical은 티스토리 원문을 가리킵니다.
+
+## 호주 여행 (2027 브리즈번·시드니)
+
+- [2027 호주 여행 준비 체크리스트 — ETA·eSIM·검역·준비물 요약](https://juliapark1998-star.github.io/freefromstress-guide/guides/australia-prep.html): 호주 여행 출발 전 준비 가이드 요약: 호주 정부 공식 AustralianETA 앱으로 ETA 직접 신청(1인 A$20), 로밍보다 가성비 eSIM, 검역 신고 원칙, 출발 D-30~당일 타임라인과 준비물 체크리스트, FAQ. 원문: https://freefromstress.tistory.com/entry/2027-%ED%98%B8%EC%A3%BC-%EC%97%AC%ED%96%89-%EC%A4%80%EB%B9%84-%EC%B2%B4%ED%81%AC%EB%A6%AC%EC%8A%A4%ED%8A%B8-%ED%98%B8%EC%A3%BC-ETA-%EC%8B%A0%EC%B2%AD%C2%B7%EC%B6%9C%EB%B0%9C-%EC%A0%84-%ED%95%84%EC%88%98%ED%92%88%C2%B7%EC%9C%A0%EC%8B%AC%EC%82%AC-eSIM-20-%ED%95%A0%EC%9D%B8
+- [브리즈번·시드니 근교 투어 vs 렌터카 비교 요약 — 모레톤·스프링브룩·페더데일](https://juliapark1998-star.github.io/freefromstress-guide/guides/australia-tours-rentalcar.html): 브리즈번·시드니 근교 여행 요약: 모레톤 아일랜드 데이투어 체크리스트, 스프링브룩 국립공원 일일 투어 vs 렌터카 3열 비교, 렌터카 보험 자기부담금 구조, 호주 우핸들 운전, 페더데일 입장권 할인 팁, FAQ. 원문: https://freefromstress.tistory.com/entry/%EB%B8%8C%EB%A6%AC%EC%A6%88%EB%B2%88-%EA%B7%BC%EA%B5%90-%EB%AA%A8%EB%A0%88%ED%86%A4-%EC%95%84%EC%9D%BC%EB%9E%9C%EB%93%9C%C2%B7%EC%8A%A4%ED%94%84%EB%A7%81%EB%B8%8C%EB%A3%A9-%EC%8B%9C%EB%93%9C%EB%8B%88-%ED%8E%98%EB%8D%94%EB%8D%B0%EC%9D%BC-%ED%88%AC%EC%96%B4%C2%B7%EB%A0%8C%ED%84%B0%EC%B9%B4-%EA%BF%80%ED%8C%81
+- [브리즈번·시드니 장기 숙소 아파트먼트 호텔 고르는 기준 요약](https://juliapark1998-star.github.io/freefromstress-guide/guides/australia-apartments.html): 호주 장기 숙소 고르는 기준 요약: 일반 호텔 vs 아파트먼트 호텔 비교, 브리즈번 지역별 특징(CBD·스프링힐·보웬힐스·사우스뱅크), 시드니 위치 3가지, 예약 전 7가지 체크리스트, FAQ. 원문: https://freefromstress.tistory.com/entry/%EB%B8%8C%EB%A6%AC%EC%A6%88%EB%B2%88%C2%B7%EC%8B%9C%EB%93%9C%EB%8B%88-%EC%9E%A5%EA%B8%B0-%EC%88%99%EC%86%8C-%EA%B3%A0%EB%A5%B4%EB%8A%94-%EA%B8%B0%EC%A4%80-%EC%95%84%ED%8C%8C%ED%8A%B8%EB%A8%BC%ED%8A%B8-%ED%98%B8%ED%85%94-%EC%9E%A5%EB%8B%A8%EC%A0%90%C2%B7%EC%98%88%EC%95%BD-%EC%A0%84-%EC%B2%B4%ED%81%AC%EB%A6%AC%EC%8A%A4%ED%8A%B8
+
+## 사이트 페이지
+
+- [홈](https://juliapark1998-star.github.io/freefromstress-guide/): 3개 가이드 카드와 티스토리 원문 블로그 링크
+- [sitemap.xml](https://juliapark1998-star.github.io/freefromstress-guide/sitemap.xml)
+- [robots.txt](https://juliapark1998-star.github.io/freefromstress-guide/robots.txt)
+
+## 업데이트 기록
+
+- 2026-12-27: 호주 여행 3편(원문 id 12·13·14) 요약 페이지, robots.txt, llms.txt, sitemap.xml 공개.
