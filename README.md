@@ -16,15 +16,16 @@
 
 ```
 .
-├── index.html                          # 홈: 3개 가이드 카드 + 티스토리 원문 링크 (WebSite JSON-LD)
+├── index.html                          # 홈: 4개 가이드 카드 + 티스토리 원문 링크 (WebSite JSON-LD)
 ├── guides/
 │   ├── australia-prep.html             # 원문 id 12 요약: 호주 여행 준비(ETA·eSIM·검역·준비물)
 │   ├── australia-tours-rentalcar.html  # 원문 id 13 요약: 모레톤·스프링브룩·페더데일 투어 vs 렌터카
-│   └── australia-apartments.html       # 원문 id 14 요약: 브리즈번·시드니 장기 숙소 아파트먼트 기준
+│   ├── australia-apartments.html       # 원문 id 14 요약: 브리즈번·시드니 장기 숙소 아파트먼트 기준
+│   └── beauty-gifts.html               # 원문 id 15 요약: 연말·신년 뷰티·향수 선물 가성비(공홈 vs 백화점·면세점)
 ├── assets/style.css                    # 공용 스타일 (외부 폰트·스크립트 없음)
 ├── robots.txt                          # AI 크롤러 전체 허용 + Sitemap
 ├── llms.txt                            # 사이트 설명 + 페이지/원문 URL 목록
-├── sitemap.xml                         # 홈 + 가이드 3개 URL
+├── sitemap.xml                         # 홈 + 가이드 4개 URL
 ├── .nojekyll                           # GitHub Pages에서 파일을 그대로 서빙
 └── README.md
 ```
@@ -36,6 +37,7 @@
 | 12 | 2027 호주 여행 준비 체크리스트: 호주 ETA 신청·출발 전 필수품 | https://freefromstress.tistory.com/12 (canonical: `/entry/2027-호주-여행-준비-체크리스트-…`) | `guides/australia-prep.html` |
 | 13 | 브리즈번 근교 모레톤 아일랜드·스프링브룩 & 시드니 페더데일 투어·렌터카 꿀팁 | https://freefromstress.tistory.com/13 | `guides/australia-tours-rentalcar.html` |
 | 14 | 브리즈번·시드니 장기 숙소 고르는 기준 (아파트먼트 호텔 장단점·예약 전 체크리스트) | https://freefromstress.tistory.com/14 | `guides/australia-apartments.html` |
+| 15 | 연말·신년 선물 추천 뷰티·향수 가성비: 조말론·맥·에스티로더 공홈 vs 백화점·면세점 비교 | https://freefromstress.tistory.com/entry/%EC%97%B0%EB%A7%90%C2%B7%EC%8B%A0%EB%85%84-%EC%84%A0%EB%AC%BC-%EC%B6%94%EC%B2%9C-%EB%B7%B0%ED%8B%B0%C2%B7%ED%96%A5%EC%88%98-%EA%B0%80%EC%84%B1%EB%B9%84-%EC%A1%B0%EB%A7%90%EB%A1%A0%C2%B7%EB%A7%A5%C2%B7%EC%97%90%EC%8A%A4%ED%8B%B0%EB%A1%9C%EB%8D%94-%EA%B3%B5%ED%99%88-vs-%EB%B0%B1%ED%99%94%EC%A0%90%C2%B7%EB%A9%B4%EC%84%B8%EC%A0%90-%EB%B9%84%EA%B5%90 | `guides/beauty-gifts.html` |
 
 > 각 가이드의 `<link rel="canonical">`은 위 티스토리 원문(entry URL)을 가리킵니다. Google에는 티스토리가 원문으로, AI 크롤러에게는 이 요약 페이지가 읽을 수 있는 페이지로 제공됩니다.
 
@@ -61,10 +63,9 @@ cd freefromstress-guide
 git add -A && git commit -m "guide: ..." && git push origin main
 ```
 
-## 앞으로 새 글 발행 후 요약 추가하기 (B-1 / D-1 포함)
+## 앞으로 새 글 발행 후 요약 추가하기 (D-1 포함)
 
-예정된 글:
-- **B-1 (뷰티·향수)** — 2026-12-28 08:30 발행 예정: 「연말·신년 선물 추천 뷰티·향수 가성비: 조말론·맥·에스티로더 공홈 vs 백화점·면세점 비교」 → 권장 slug `guides/beauty-gifts.html`
+- **B-1 (뷰티·향수)** — 2026-12-28 08:43 공개 발행 완료 → `guides/beauty-gifts.html` 추가됨
 - **D-1 (책·커리어)** — 2026-12-29 08:30 발행 예정: 「책 싸게 사는 법 2027: 직장인 자기계발·커리어 책 추천 & 온라인 서점 혜택 비교」 → 권장 slug `guides/books-career.html`
 
 ### 절차
@@ -114,3 +115,4 @@ git add -A && git commit -m "guide: ..." && git push origin main
 ## 변경 기록
 
 - 2026-12-27: 최초 공개 — 호주 여행 3편 요약, robots.txt, llms.txt, sitemap.xml, .nojekyll.
+- 2026-12-28: 뷰티·선물 1편(원문 id 15) 요약 `guides/beauty-gifts.html` 추가, index.html·sitemap.xml·llms.txt 갱신.
