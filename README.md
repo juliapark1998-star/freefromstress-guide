@@ -16,7 +16,7 @@
 
 ```
 .
-├── index.html                          # 홈: 7개 가이드 카드 + 티스토리 원문 링크 (WebSite JSON-LD)
+├── index.html                          # 홈: 8개 가이드 카드 + 티스토리 원문 링크 (WebSite JSON-LD)
 ├── guides/
 │   ├── australia-prep.html             # 원문 id 12 요약: 호주 여행 준비(ETA·eSIM·검역·준비물)
 │   ├── australia-tours-rentalcar.html  # 원문 id 13 요약: 모레톤·스프링브룩·페더데일 투어 vs 렌터카
@@ -24,11 +24,12 @@
 │   ├── sydney-tours.html               # 원문 id 16 요약: 시드니 오페라 하우스·블루마운틴·포트스테판 투어 가성비(자유여행 vs 한국어 일일투어)
 │   ├── beauty-gifts.html               # 원문 id 15 요약: 연말·신년 뷰티·향수 선물 가성비(공홈 vs 백화점·면세점)
 │   ├── books-career.html               # 원문 id 17 요약: 책 싸게 사는 법 2027(도서정가제 할인 한도·온라인 서점 혜택·자기계발 책)
-│   └── weightlifting-shoes.html       # 원문 id 18 요약: 발볼 넓은 사람 역도화 고르는 기준 2026(TYR L-2·로말레오4·Do-Win 2.0 비교)
+│   ├── weightlifting-shoes.html       # 원문 id 18 요약: 발볼 넓은 사람 역도화 고르는 기준 2026(TYR L-2·로말레오4·Do-Win 2.0 비교)
+│   └── usj-tickets.html                # 원문 id 19 요약: 유니버설 스튜디오 재팬(USJ) 입장권 1+1·익스프레스 패스 가격 비교 2027
 ├── assets/style.css                    # 공용 스타일 (외부 폰트·스크립트 없음)
 ├── robots.txt                          # AI 크롤러 전체 허용 + Sitemap
 ├── llms.txt                            # 사이트 설명 + 페이지/원문 URL 목록
-├── sitemap.xml                         # 홈 + 가이드 7개 URL
+├── sitemap.xml                         # 홈 + 가이드 8개 URL
 ├── .nojekyll                           # GitHub Pages에서 파일을 그대로 서빙
 └── README.md
 ```
@@ -44,6 +45,8 @@
 | 16 | 시드니 오페라 하우스·블루마운틴·포트스테판 투어 가성비: 자유여행 vs 한국어 일일투어 | https://freefromstress.tistory.com/entry/%EC%8B%9C%EB%93%9C%EB%8B%88-%EC%98%A4%ED%8E%98%EB%9D%BC-%ED%95%98%EC%9A%B0%EC%8A%A4%C2%B7%EB%B8%94%EB%A3%A8%EB%A7%88%EC%9A%B4%ED%8B%B4%C2%B7%ED%8F%AC%ED%8A%B8%EC%8A%A4%ED%85%8C%ED%8C%90-%ED%88%AC%EC%96%B4-%EA%B0%80%EC%84%B1%EB%B9%84-%EC%9E%90%EC%9C%A0%EC%97%AC%ED%96%89-vs-%ED%95%9C%EA%B5%AD%EC%96%B4-%EC%9D%BC%EC%9D%BC%ED%88%AC%EC%96%B4 | `guides/sydney-tours.html` |
 | 17 | 책 싸게 사는 법 2027: 직장인 자기계발·커리어 책 추천 & 온라인 서점 혜택 비교 | https://freefromstress.tistory.com/entry/%EC%B1%85-%EC%8B%B8%EA%B2%8C-%EC%82%AC%EB%8A%94-%EB%B2%95-2027-%EC%A7%81%EC%9E%A5%EC%9D%B8-%EC%9E%90%EA%B8%B0%EA%B3%84%EB%B0%9C%C2%B7%EC%BB%A4%EB%A6%AC%EC%96%B4-%EC%B1%85-%EC%B6%94%EC%B2%9C-%EC%98%A8%EB%9D%BC%EC%9D%B8-%EC%84%9C%EC%A0%90-%ED%98%9C%ED%83%9D-%EB%B9%84%EA%B5%90 | `guides/books-career.html` |
 | 18 | 발볼 넓은 사람 역도화 고르는 기준 2026: TYR L-2 · 로말레오4 · Do-Win 2.0 비교 | https://freefromstress.tistory.com/entry/%EB%B0%9C%EB%B3%BC-%EB%84%93%EC%9D%80-%EC%82%AC%EB%9E%8C-%EC%97%AD%EB%8F%84%ED%99%94-%EA%B3%A0%EB%A5%B4%EB%8A%94-%EA%B8%B0%EC%A4%80-2026-TYR-L-2-%EB%A1%9C%EB%A7%90%EB%A0%88%EC%98%A44-Do-Win-2-0-%EB%B9%84%EA%B5%90 | `guides/weightlifting-shoes.html` |
+
+| 19 | 유니버설 스튜디오 재팬 입장권 1+1 총정리 2027: USJ 일반권·익스프레스 패스·슈퍼 닌텐도 월드 확약권 가격 비교 | https://freefromstress.tistory.com/entry/%EC%9C%A0%EB%8B%88%EB%B2%84%EC%84%A4-%EC%8A%A4%ED%8A%9C%EB%94%94%EC%98%A4-%EC%9E%AC%ED%8C%AC-%EC%9E%85%EC%9E%A5%EA%B6%8C-11-%EC%B4%9D%EC%A0%95%EB%A6%AC-2027 | `guides/usj-tickets.html` |
 
 > 각 가이드의 `<link rel="canonical">`은 위 티스토리 원문(entry URL)을 가리킵니다. Google에는 티스토리가 원문으로, AI 크롤러에게는 이 요약 페이지가 읽을 수 있는 페이지로 제공됩니다.
 
@@ -75,6 +78,7 @@ git add -A && git commit -m "guide: ..." && git push origin main
 - **A-4 (시드니 근교 투어)** — 2026-12-28 10:00 공개 발행 완료 → `guides/sydney-tours.html` 추가됨
 - **D-1 (책·커리어)** — 2026-12-29 08:58 공개 발행 완료(원문 id 17) → 「책 싸게 사는 법 2027: 직장인 자기계발·커리어 책 추천 & 온라인 서점 혜택 비교」 → `guides/books-career.html` 추가됨
 - **C-1 (역도화·운동)** — 2026-12-31 17:19 공개 발행 완료(원문 id 18) → 「발볼 넓은 사람 역도화 고르는 기준 2026: TYR L-2 · 로말레오4 · Do-Win 2.0 비교」 → `guides/weightlifting-shoes.html` 추가됨
+- **USJ (해외 여행·티켓)** — 2027-01-01 16:42 공개 발행 완료(원문 id 19) → 「유니버설 스튜디오 재팬 입장권 1+1 총정리 2027: USJ 일반권·익스프레스 패스·슈퍼 닌텐도 월드 확약권 가격 비교」 → `guides/usj-tickets.html` 추가됨
 
 ### 절차
 
@@ -127,3 +131,4 @@ git add -A && git commit -m "guide: ..." && git push origin main
 - 2026-12-28: 호주 여행 4편(원문 id 16) 요약 `guides/sydney-tours.html` 추가, index.html·sitemap.xml·llms.txt 갱신.
 - 2026-12-29: 책·커리어 1편(원문 id 17) 요약 `guides/books-career.html` 추가, index.html·sitemap.xml·llms.txt 갱신.
 - 2026-12-31: 역도화·운동 1편(원문 id 18) 요약 `guides/weightlifting-shoes.html` 추가, index.html·sitemap.xml·llms.txt 갱신.
+- 2027-01-01: 해외 여행·티켓 1편(원문 id 19) 요약 `guides/usj-tickets.html` 추가, index.html·sitemap.xml·llms.txt 갱신.
